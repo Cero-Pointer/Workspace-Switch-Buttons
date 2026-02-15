@@ -1,0 +1,9 @@
+{
+  "name": "Workspace switch buttons",
+  "description": "buttons to switch the virtual desktop",
+  "uuid": "workspace-buttons@funkwald.de",
+  "shell-version": [
+    "49"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.workspace-buttons"
+}
